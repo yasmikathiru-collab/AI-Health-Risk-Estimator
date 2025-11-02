@@ -1,0 +1,11 @@
+Age,BMI,BloodPressure,Cholesterol,Glucose,Smoking,Alcohol,PhysicalActivity,HealthRisk
+25,22,120,180,90,0,0,1,Low
+45,28,140,200,130,1,1,0,High
+35,26,130,190,110,0,0,1,Medium
+50,30,150,230,160,1,1,0,High
+28,23,125,185,95,0,0,1,Low
+60,32,160,250,170,1,1,0,High
+33,25,135,195,100,0,0,1,Medium
+41,27,138,210,120,0,1,1,Medium
+55,31,145,240,150,1,1,0,High
+22,21,115,175,85,0,0,1,Low
